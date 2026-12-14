@@ -8,7 +8,6 @@
 
 | Resource | Description |
 | -------- | ----------- |
-| [deid_tools.md](deid_tools.md) | Comparison of de-identification tools for DICOM metadata anonymization and burned-in pixel PHI removal, with pros, cons, and subgroup evaluation notes. |
 | [deid_tools_support.md](deid_tools_support.md) | This catalog contains evaluation matrix of DICOM de-id tools for pipeline selection. It covers support for language/packaging, async-batch suitability, metadata + pixel PHI coverage, and MONAI integration. |
 | [deid_datasets.md](deid_datasets.md) | Catalog of datasets with synthetic PHI and clean ultrasound sources suitable for PHI injection, with links and usage notes. |
 | [phase1_synthetic_phi.ipynb](phase1_synthetic_phi.ipynb) | Phase 1 synthetic PHI pipeline notebook: burns known synthetic identifiers into lung POCUS images, writes multi-frame DICOMs, and produces ground-truth overlay manifests for testing de-id tools. |
@@ -32,3 +31,4 @@
 | Tamas Ungi | Dave Dinh |
 | Joel Jacob Tomson | Luv Kohli |
 | Sharanya Balachandran | Shuhei Misawa |
+| Gajendra Singh | Xochitl Iveth Gomez Morales | 
